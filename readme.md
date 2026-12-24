@@ -2,7 +2,7 @@
 
 A Python program developed for the "Introduction to Programming" (EPR) course at Goethe University Frankfurt (Winter Semester 2026/27). It reads a sequence of numbers representing a balanced binary tree, classifies whether the structure is a min-heap, max-heap, both, or not a heap (including strict monotonicity), and renders the tree with directed edges using Turtle graphics.
 
-**Date:** [YYYY-MM-DD]
+**Date:** [4/12/2026]
 
 ## Table of contents
 
